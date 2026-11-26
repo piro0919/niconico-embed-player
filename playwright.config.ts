@@ -22,7 +22,7 @@ export default defineConfig({
     {
       grepInvert: /@real/,
       name: "chromium",
-      use: { ...devices["Desktop Chrome"] },
+      use: { ...devices["Desktop Chrome"], channel: "chrome" },
     },
     {
       grepInvert: /@real/,
@@ -32,7 +32,7 @@ export default defineConfig({
     {
       grep: /@real/,
       name: "real",
-      use: { ...devices["Desktop Chrome"] },
+      use: { ...devices["Desktop Chrome"], channel: "chrome" },
     },
   ],
   webServer: {
