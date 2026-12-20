@@ -67,7 +67,7 @@
     "jsdom": "^31.3.0",
     "lefthook": "^2.3.3",
     "next": "16.5.3",
-    "next-intl": "^4.17.3",
+    "next-intl": "^4.17.4",
     "publint": "^0.3.25",
     "react": "19.3.1",
     "react-dom": "19.3.1",
